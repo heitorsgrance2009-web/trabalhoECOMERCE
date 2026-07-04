@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crazy Machines - Meus Pedidos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <ul class="menu">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="quem-somos.html">Quem Somos</a></li>
+      <li><a href="produtos.html">Produtos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="cadastro.html">Cadastro</a></li>
+    </ul>
+
+    <div class="header-acoes">
+      <a href="busca.html" title="Buscar">🔍</a>
+      <a href="pedidos.html" title="Meus pedidos">🛒</a>
+      <div class="logo-selo">
+        <span class="linha1">CRAZY</span>
+        <span class="linha2">MACHINES</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="titulo-pagina">Suas Compras</h1>
+
+    <div class="pedidos-container">
+
+      <div class="pedido-item">
+        <div class="foto-placeholder"><img src="peck-deck.png" alt="Peck Deck"></div>
+        <p class="pedido-nome">Peck Deck</p>
+        <input type="number" value="1" min="1">
+        <p class="pedido-preco">R$ 8.490,00</p>
+      </div>
+
+      <div class="pedido-item">
+        <div class="foto-placeholder"><img src="leg-press.png" alt="Leg Press"></div>
+        <p class="pedido-nome">Leg Press</p>
+        <input type="number" value="1" min="1">
+        <p class="pedido-preco">R$ 14.990,00</p>
+      </div>
+
+      <form class="pedido-resumo" action="#" method="post">
+        <div class="campo">
+          <label for="pagamento">Forma de pagamento:</label>
+          <select id="pagamento" name="pagamento">
+            <option value="pix">Pix</option>
+            <option value="cartao">Cartão de Crédito</option>
+            <option value="boleto">Boleto</option>
+          </select>
+        </div>
+
+        <div class="pedido-total">
+          <span>Total</span>
+          <span>R$ 23.480,00</span>
+        </div>
+
+        <button type="submit" class="btn-enviar">Finalizar Pedido</button>
+      </form>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="rodape-info">
+      <span class="marca">Crazy Machines</span>
+      <span>📍 Minas Gerais - Brasil</span>
+      <span>✉️ contato@crazymachines.com.br</span>
+      <span>📱 @crazymachines</span>
+    </div>
+    <p class="rodape-copy">© 2026 Crazy Machines. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
